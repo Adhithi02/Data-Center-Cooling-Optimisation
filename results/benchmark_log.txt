@@ -1,0 +1,57 @@
+1. throughput
+  numpy         200x120:     168.6 Mcell-updates/s
+  serial        200x120:     330.3 Mcell-updates/s
+  cpu-parallel  200x120:     404.7 Mcell-updates/s
+  gpu           200x120:     754.1 Mcell-updates/s
+  gpu-shared    200x120:     777.3 Mcell-updates/s
+  numpy         400x240:     145.3 Mcell-updates/s
+  serial        400x240:     333.5 Mcell-updates/s
+  cpu-parallel  400x240:    1235.3 Mcell-updates/s
+  gpu           400x240:    1459.2 Mcell-updates/s
+  gpu-shared    400x240:    1797.8 Mcell-updates/s
+  numpy         800x480:      29.8 Mcell-updates/s
+  serial        800x480:     317.9 Mcell-updates/s
+  cpu-parallel  800x480:    1782.0 Mcell-updates/s
+  gpu           800x480:    3152.4 Mcell-updates/s
+  gpu-shared    800x480:    3292.5 Mcell-updates/s
+  serial        1600x960:     314.9 Mcell-updates/s
+  cpu-parallel  1600x960:     851.4 Mcell-updates/s
+  gpu           1600x960:    3768.5 Mcell-updates/s
+  gpu-shared    1600x960:    3610.9 Mcell-updates/s
+  serial        2400x1440:     311.7 Mcell-updates/s
+  cpu-parallel  2400x1440:     808.3 Mcell-updates/s
+  gpu           2400x1440:    3794.9 Mcell-updates/s
+  gpu-shared    2400x1440:    3623.3 Mcell-updates/s
+2. threads
+   1 threads:    823.5 Mcell-updates/s
+   2 threads:   1259.3 Mcell-updates/s
+   4 threads:   1468.0 Mcell-updates/s
+   6 threads:   1519.2 Mcell-updates/s
+  12 threads:   1621.3 Mcell-updates/s
+3. block size
+  8x8          :   3767.7 Mcell-updates/s
+  16x16        :   3759.4 Mcell-updates/s
+  32x4         :   3755.5 Mcell-updates/s
+  32x8         :   3755.4 Mcell-updates/s
+  32x16        :   3774.2 Mcell-updates/s
+  32x32        :   2917.8 Mcell-updates/s
+  64x4         :   3755.2 Mcell-updates/s
+  128x2        :   3749.1 Mcell-updates/s
+  16x16 shared :   3603.6 Mcell-updates/s
+4. adaptive, cold start
+  200x120: speedup 0.40x, work 57%, max err 0.200 K, inlet err 0.0002 K
+  400x240: speedup 1.11x, work 37%, max err 0.200 K, inlet err 0.0008 K
+  800x480: speedup 1.92x, work 31%, max err 0.126 K, inlet err 0.0011 K
+5. adaptive, what-if
+  200x120: speedup 0.71x, work 51%, max err 0.205 K, inlet err 0.0002 K
+  400x240: speedup 1.21x, work 33%, max err 0.226 K, inlet err 0.0006 K
+  800x480: speedup 1.87x, work 29%, max err 0.137 K, inlet err 0.0013 K
+6. tolerance sweep
+  tol_cool 0.0005: speedup 0.91x, work 92%, max err 0.000 K, RMSE 0.0000 K, inlet err 0.0000 K
+  tol_cool 0.001: speedup 0.93x, work 90%, max err 0.005 K, RMSE 0.0003 K, inlet err 0.0000 K
+  tol_cool 0.002: speedup 0.96x, work 89%, max err 0.015 K, RMSE 0.0012 K, inlet err 0.0001 K
+  tol_cool 0.005: speedup 1.61x, work 47%, max err 0.067 K, RMSE 0.0068 K, inlet err 0.0007 K
+  tol_cool 0.01: speedup 1.36x, work 29%, max err 0.137 K, RMSE 0.0146 K, inlet err 0.0013 K
+  tol_cool 0.02: speedup 2.13x, work 25%, max err 0.349 K, RMSE 0.0352 K, inlet err 0.0021 K
+  tol_cool 0.05: speedup 1.52x, work 21%, max err 0.934 K, RMSE 0.1000 K, inlet err 0.0054 K
+wrote C:\Users\Adhithi C Iyer\Desktop\pagp_lab\scripts\..\results/benchmark.json

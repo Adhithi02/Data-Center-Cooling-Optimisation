@@ -1,0 +1,685 @@
+{
+ "backend": "batch-gpu",
+ "evaluations": 415,
+ "wall_time_s": 33.03051490004873,
+ "before": {
+  "fans": [
+   0.5,
+   0.85,
+   0.55,
+   0.85
+  ],
+  "temps": [
+   18.0,
+   18.0,
+   18.0,
+   18.0
+  ],
+  "power_kw": 169.7915663309164,
+  "max_inlet": 37.372066497802734
+ },
+ "after": {
+  "fans": [
+   0.7999999999999999,
+   0.85,
+   0.65,
+   0.55
+  ],
+  "temps": [
+   22.0,
+   24.0,
+   23.5,
+   25.0
+  ],
+  "power_kw": 112.46334699718743,
+  "max_inlet": 26.46852684020996
+ },
+ "history": [
+  [
+   0,
+   169.7915663309164,
+   37.372066497802734,
+   35.6531982421875
+  ],
+  [
+   1,
+   170.47406633091643,
+   34.2498893737793,
+   14.609428405761719
+  ],
+  [
+   2,
+   171.42656633091642,
+   30.15039825439453,
+   3.6503982543945312
+  ],
+  [
+   3,
+   172.69406633091643,
+   25.607900619506836,
+   0.0
+  ],
+  [
+   4,
+   166.2194859518618,
+   25.607900619506836,
+   0.0
+  ],
+  [
+   5,
+   160.12531838460433,
+   26.086105346679688,
+   0.0
+  ],
+  [
+   6,
+   154.98174325563235,
+   26.10150909423828,
+   0.0
+  ],
+  [
+   7,
+   151.8390919987936,
+   26.116910934448242,
+   0.0
+  ],
+  [
+   8,
+   150.09896734441344,
+   26.13231086730957,
+   0.0
+  ],
+  [
+   9,
+   148.29830551811799,
+   26.075212478637695,
+   0.0
+  ],
+  [
+   10,
+   146.75684830957323,
+   26.017393112182617,
+   0.0
+  ],
+  [
+   11,
+   143.06946360627438,
+   26.487144470214844,
+   0.0
+  ],
+  [
+   12,
+   141.9897780370119,
+   26.425466537475586,
+   0.0
+  ],
+  [
+   13,
+   141.86855216153018,
+   25.38810157775879,
+   0.0
+  ],
+  [
+   14,
+   133.1703980394664,
+   25.389253616333008,
+   0.0
+  ],
+  [
+   15,
+   127.21409329343186,
+   26.321054458618164,
+   0.0
+  ],
+  [
+   16,
+   121.00789920302437,
+   26.321125030517578,
+   0.0
+  ],
+  [
+   17,
+   116.88416355154042,
+   26.321197509765625,
+   0.0
+  ],
+  [
+   18,
+   116.88416355154042,
+   26.321197509765625,
+   0.0
+  ],
+  [
+   19,
+   114.72155062681753,
+   26.371387481689453,
+   0.0
+  ],
+  [
+   20,
+   113.39223070885181,
+   26.46642303466797,
+   0.0
+  ],
+  [
+   21,
+   113.39223070885181,
+   26.46642303466797,
+   0.0
+  ],
+  [
+   22,
+   112.46334699718743,
+   26.46852684020996,
+   0.0
+  ]
+ ],
+ "recommendations": [
+  {
+   "crac": "CRAC-1 (west)",
+   "action": "Raise supply temperature",
+   "from": "18.0 \u00b0C",
+   "to": "22.0 \u00b0C",
+   "why": "warmer supply air lets the chiller run at a higher COP"
+  },
+  {
+   "crac": "CRAC-1 (west)",
+   "action": "Increase fan speed",
+   "from": "50%",
+   "to": "80%",
+   "why": "more cold air stops hot exhaust being drawn back into rack inlets"
+  },
+  {
+   "crac": "CRAC-2 (east)",
+   "action": "Raise supply temperature",
+   "from": "18.0 \u00b0C",
+   "to": "24.0 \u00b0C",
+   "why": "warmer supply air lets the chiller run at a higher COP"
+  },
+  {
+   "crac": "CRAC-3 (north)",
+   "action": "Raise supply temperature",
+   "from": "18.0 \u00b0C",
+   "to": "23.5 \u00b0C",
+   "why": "warmer supply air lets the chiller run at a higher COP"
+  },
+  {
+   "crac": "CRAC-3 (north)",
+   "action": "Increase fan speed",
+   "from": "55%",
+   "to": "65%",
+   "why": "more cold air stops hot exhaust being drawn back into rack inlets"
+  },
+  {
+   "crac": "CRAC-4 (south)",
+   "action": "Raise supply temperature",
+   "from": "18.0 \u00b0C",
+   "to": "25.0 \u00b0C",
+   "why": "warmer supply air lets the chiller run at a higher COP"
+  },
+  {
+   "crac": "CRAC-4 (south)",
+   "action": "Reduce fan speed",
+   "from": "85%",
+   "to": "55%",
+   "why": "this zone was overcooled; fan power falls with speed\u00b3"
+  },
+  {
+   "crac": "Summary",
+   "action": "Expected result",
+   "from": "169.8 kW, 2 hotspot(s), max inlet 37.4 \u00b0C",
+   "to": "112.5 kW, 0 hotspot(s), max inlet 26.5 \u00b0C",
+   "why": "saves 57.3 kW of cooling power (33.8%)"
+  }
+ ],
+ "racks_after": [
+  {
+   "rack": "A01",
+   "power_kw": 6.7,
+   "inlet_mean_c": 23.01814842224121,
+   "inlet_max_c": 23.433225631713867,
+   "status": "ok"
+  },
+  {
+   "rack": "A02",
+   "power_kw": 5.4,
+   "inlet_mean_c": 23.541921615600586,
+   "inlet_max_c": 23.911636352539062,
+   "status": "ok"
+  },
+  {
+   "rack": "A03",
+   "power_kw": 4.6,
+   "inlet_mean_c": 23.87727165222168,
+   "inlet_max_c": 24.255229949951172,
+   "status": "ok"
+  },
+  {
+   "rack": "A04",
+   "power_kw": 4.6,
+   "inlet_mean_c": 24.099401473999023,
+   "inlet_max_c": 24.465702056884766,
+   "status": "ok"
+  },
+  {
+   "rack": "A05",
+   "power_kw": 7.3,
+   "inlet_mean_c": 24.175941467285156,
+   "inlet_max_c": 24.502567291259766,
+   "status": "ok"
+  },
+  {
+   "rack": "A06",
+   "power_kw": 15.8,
+   "inlet_mean_c": 24.082021713256836,
+   "inlet_max_c": 24.45892333984375,
+   "status": "ok"
+  },
+  {
+   "rack": "A07",
+   "power_kw": 6.6,
+   "inlet_mean_c": 24.190040588378906,
+   "inlet_max_c": 24.608417510986328,
+   "status": "ok"
+  },
+  {
+   "rack": "A08",
+   "power_kw": 7.1,
+   "inlet_mean_c": 24.299150466918945,
+   "inlet_max_c": 24.656455993652344,
+   "status": "ok"
+  },
+  {
+   "rack": "A09",
+   "power_kw": 6.4,
+   "inlet_mean_c": 24.296720504760742,
+   "inlet_max_c": 24.65764045715332,
+   "status": "ok"
+  },
+  {
+   "rack": "A10",
+   "power_kw": 7.8,
+   "inlet_mean_c": 24.28089141845703,
+   "inlet_max_c": 24.652315139770508,
+   "status": "ok"
+  },
+  {
+   "rack": "A11",
+   "power_kw": 7.4,
+   "inlet_mean_c": 24.339569091796875,
+   "inlet_max_c": 24.718889236450195,
+   "status": "ok"
+  },
+  {
+   "rack": "A12",
+   "power_kw": 4.5,
+   "inlet_mean_c": 24.342905044555664,
+   "inlet_max_c": 24.719951629638672,
+   "status": "ok"
+  },
+  {
+   "rack": "A13",
+   "power_kw": 7.5,
+   "inlet_mean_c": 24.282079696655273,
+   "inlet_max_c": 24.639793395996094,
+   "status": "ok"
+  },
+  {
+   "rack": "A14",
+   "power_kw": 4.6,
+   "inlet_mean_c": 24.229860305786133,
+   "inlet_max_c": 24.59589385986328,
+   "status": "ok"
+  },
+  {
+   "rack": "A15",
+   "power_kw": 7.1,
+   "inlet_mean_c": 24.135866165161133,
+   "inlet_max_c": 24.47518539428711,
+   "status": "ok"
+  },
+  {
+   "rack": "A16",
+   "power_kw": 5.1,
+   "inlet_mean_c": 24.06208610534668,
+   "inlet_max_c": 24.354740142822266,
+   "status": "ok"
+  },
+  {
+   "rack": "B01",
+   "power_kw": 7.5,
+   "inlet_mean_c": 24.056299209594727,
+   "inlet_max_c": 26.445932388305664,
+   "status": "ok"
+  },
+  {
+   "rack": "B02",
+   "power_kw": 6.4,
+   "inlet_mean_c": 23.771657943725586,
+   "inlet_max_c": 24.347026824951172,
+   "status": "ok"
+  },
+  {
+   "rack": "B03",
+   "power_kw": 5.5,
+   "inlet_mean_c": 23.946252822875977,
+   "inlet_max_c": 24.3299503326416,
+   "status": "ok"
+  },
+  {
+   "rack": "B04",
+   "power_kw": 6.0,
+   "inlet_mean_c": 24.120969772338867,
+   "inlet_max_c": 24.50165557861328,
+   "status": "ok"
+  },
+  {
+   "rack": "B05",
+   "power_kw": 4.6,
+   "inlet_mean_c": 24.275314331054688,
+   "inlet_max_c": 24.674175262451172,
+   "status": "ok"
+  },
+  {
+   "rack": "B06",
+   "power_kw": 4.9,
+   "inlet_mean_c": 24.362802505493164,
+   "inlet_max_c": 24.728967666625977,
+   "status": "ok"
+  },
+  {
+   "rack": "B07",
+   "power_kw": 15.3,
+   "inlet_mean_c": 24.162477493286133,
+   "inlet_max_c": 24.645179748535156,
+   "status": "ok"
+  },
+  {
+   "rack": "B08",
+   "power_kw": 6.8,
+   "inlet_mean_c": 24.229589462280273,
+   "inlet_max_c": 24.63275909423828,
+   "status": "ok"
+  },
+  {
+   "rack": "B09",
+   "power_kw": 6.7,
+   "inlet_mean_c": 24.314834594726562,
+   "inlet_max_c": 24.67882537841797,
+   "status": "ok"
+  },
+  {
+   "rack": "B10",
+   "power_kw": 5.8,
+   "inlet_mean_c": 24.307222366333008,
+   "inlet_max_c": 24.678308486938477,
+   "status": "ok"
+  },
+  {
+   "rack": "B11",
+   "power_kw": 8.0,
+   "inlet_mean_c": 24.27305793762207,
+   "inlet_max_c": 24.64362335205078,
+   "status": "ok"
+  },
+  {
+   "rack": "B12",
+   "power_kw": 7.9,
+   "inlet_mean_c": 24.34648323059082,
+   "inlet_max_c": 24.77465057373047,
+   "status": "ok"
+  },
+  {
+   "rack": "B13",
+   "power_kw": 6.9,
+   "inlet_mean_c": 24.474576950073242,
+   "inlet_max_c": 24.941450119018555,
+   "status": "ok"
+  },
+  {
+   "rack": "B14",
+   "power_kw": 6.8,
+   "inlet_mean_c": 24.6340389251709,
+   "inlet_max_c": 25.144683837890625,
+   "status": "ok"
+  },
+  {
+   "rack": "B15",
+   "power_kw": 6.9,
+   "inlet_mean_c": 24.81060218811035,
+   "inlet_max_c": 25.361143112182617,
+   "status": "ok"
+  },
+  {
+   "rack": "B16",
+   "power_kw": 5.9,
+   "inlet_mean_c": 25.061342239379883,
+   "inlet_max_c": 26.35040283203125,
+   "status": "ok"
+  },
+  {
+   "rack": "C01",
+   "power_kw": 5.0,
+   "inlet_mean_c": 24.182180404663086,
+   "inlet_max_c": 26.46852684020996,
+   "status": "ok"
+  },
+  {
+   "rack": "C02",
+   "power_kw": 7.0,
+   "inlet_mean_c": 24.12079429626465,
+   "inlet_max_c": 24.5813045501709,
+   "status": "ok"
+  },
+  {
+   "rack": "C03",
+   "power_kw": 6.3,
+   "inlet_mean_c": 24.644968032836914,
+   "inlet_max_c": 25.068496704101562,
+   "status": "ok"
+  },
+  {
+   "rack": "C04",
+   "power_kw": 5.6,
+   "inlet_mean_c": 25.172086715698242,
+   "inlet_max_c": 25.5892276763916,
+   "status": "ok"
+  },
+  {
+   "rack": "C05",
+   "power_kw": 6.2,
+   "inlet_mean_c": 25.52312660217285,
+   "inlet_max_c": 25.91757583618164,
+   "status": "ok"
+  },
+  {
+   "rack": "C06",
+   "power_kw": 7.6,
+   "inlet_mean_c": 25.681724548339844,
+   "inlet_max_c": 26.0371150970459,
+   "status": "ok"
+  },
+  {
+   "rack": "C07",
+   "power_kw": 7.8,
+   "inlet_mean_c": 25.728294372558594,
+   "inlet_max_c": 26.081600189208984,
+   "status": "ok"
+  },
+  {
+   "rack": "C08",
+   "power_kw": 5.8,
+   "inlet_mean_c": 25.741363525390625,
+   "inlet_max_c": 26.102195739746094,
+   "status": "ok"
+  },
+  {
+   "rack": "C09",
+   "power_kw": 15.1,
+   "inlet_mean_c": 25.616392135620117,
+   "inlet_max_c": 26.041276931762695,
+   "status": "ok"
+  },
+  {
+   "rack": "C10",
+   "power_kw": 5.6,
+   "inlet_mean_c": 25.800085067749023,
+   "inlet_max_c": 26.165557861328125,
+   "status": "ok"
+  },
+  {
+   "rack": "C11",
+   "power_kw": 6.6,
+   "inlet_mean_c": 25.79418182373047,
+   "inlet_max_c": 26.155353546142578,
+   "status": "ok"
+  },
+  {
+   "rack": "C12",
+   "power_kw": 5.7,
+   "inlet_mean_c": 25.726280212402344,
+   "inlet_max_c": 26.10177993774414,
+   "status": "ok"
+  },
+  {
+   "rack": "C13",
+   "power_kw": 5.9,
+   "inlet_mean_c": 25.57463836669922,
+   "inlet_max_c": 25.957422256469727,
+   "status": "ok"
+  },
+  {
+   "rack": "C14",
+   "power_kw": 7.6,
+   "inlet_mean_c": 25.358152389526367,
+   "inlet_max_c": 25.7314453125,
+   "status": "ok"
+  },
+  {
+   "rack": "C15",
+   "power_kw": 5.3,
+   "inlet_mean_c": 25.122148513793945,
+   "inlet_max_c": 25.518417358398438,
+   "status": "ok"
+  },
+  {
+   "rack": "C16",
+   "power_kw": 6.7,
+   "inlet_mean_c": 25.083436965942383,
+   "inlet_max_c": 26.271093368530273,
+   "status": "ok"
+  },
+  {
+   "rack": "D01",
+   "power_kw": 4.8,
+   "inlet_mean_c": 23.504684448242188,
+   "inlet_max_c": 23.96512794494629,
+   "status": "ok"
+  },
+  {
+   "rack": "D02",
+   "power_kw": 7.4,
+   "inlet_mean_c": 24.350492477416992,
+   "inlet_max_c": 24.725902557373047,
+   "status": "ok"
+  },
+  {
+   "rack": "D03",
+   "power_kw": 7.3,
+   "inlet_mean_c": 24.947738647460938,
+   "inlet_max_c": 25.341670989990234,
+   "status": "ok"
+  },
+  {
+   "rack": "D04",
+   "power_kw": 5.3,
+   "inlet_mean_c": 25.371164321899414,
+   "inlet_max_c": 25.76675796508789,
+   "status": "ok"
+  },
+  {
+   "rack": "D05",
+   "power_kw": 7.6,
+   "inlet_mean_c": 25.61704444885254,
+   "inlet_max_c": 26.013504028320312,
+   "status": "ok"
+  },
+  {
+   "rack": "D06",
+   "power_kw": 4.7,
+   "inlet_mean_c": 25.814977645874023,
+   "inlet_max_c": 26.237136840820312,
+   "status": "ok"
+  },
+  {
+   "rack": "D07",
+   "power_kw": 5.7,
+   "inlet_mean_c": 25.93433952331543,
+   "inlet_max_c": 26.3359375,
+   "status": "ok"
+  },
+  {
+   "rack": "D08",
+   "power_kw": 5.0,
+   "inlet_mean_c": 26.00201988220215,
+   "inlet_max_c": 26.390308380126953,
+   "status": "ok"
+  },
+  {
+   "rack": "D09",
+   "power_kw": 6.1,
+   "inlet_mean_c": 25.94055938720703,
+   "inlet_max_c": 26.36433219909668,
+   "status": "ok"
+  },
+  {
+   "rack": "D10",
+   "power_kw": 7.3,
+   "inlet_mean_c": 25.883466720581055,
+   "inlet_max_c": 26.261049270629883,
+   "status": "ok"
+  },
+  {
+   "rack": "D11",
+   "power_kw": 5.3,
+   "inlet_mean_c": 25.894845962524414,
+   "inlet_max_c": 26.26624870300293,
+   "status": "ok"
+  },
+  {
+   "rack": "D12",
+   "power_kw": 4.7,
+   "inlet_mean_c": 25.811378479003906,
+   "inlet_max_c": 26.208234786987305,
+   "status": "ok"
+  },
+  {
+   "rack": "D13",
+   "power_kw": 5.9,
+   "inlet_mean_c": 25.66181182861328,
+   "inlet_max_c": 26.049842834472656,
+   "status": "ok"
+  },
+  {
+   "rack": "D14",
+   "power_kw": 5.2,
+   "inlet_mean_c": 25.46186637878418,
+   "inlet_max_c": 25.843326568603516,
+   "status": "ok"
+  },
+  {
+   "rack": "D15",
+   "power_kw": 4.8,
+   "inlet_mean_c": 25.1766300201416,
+   "inlet_max_c": 25.54901695251465,
+   "status": "ok"
+  },
+  {
+   "rack": "D16",
+   "power_kw": 6.5,
+   "inlet_mean_c": 24.759584426879883,
+   "inlet_max_c": 25.150941848754883,
+   "status": "ok"
+  }
+ ]
+}
