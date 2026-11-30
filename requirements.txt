@@ -1,0 +1,9 @@
+# numba-cuda 0.30 still calls np.row_stack (removed in NumPy 2.4) -> pin numpy
+numpy>=2.0,<2.4
+numba>=0.60
+numba-cuda>=0.30
+scipy
+matplotlib
+streamlit
+plotly
+pandas
